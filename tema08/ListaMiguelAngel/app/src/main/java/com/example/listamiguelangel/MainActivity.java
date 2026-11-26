@@ -25,21 +25,28 @@ public class MainActivity extends AppCompatActivity {
         videojuegos = new ArrayList<>();
 
         videojuegos.add(new Videojuego("Minecraft", "PC",
-                R.drawable.minecraft));
+                "https://picsum.photos/id/1011/300/300"));
+
         videojuegos.add(new Videojuego("The Legend of Zelda", "Nintendo Switch",
-                R.drawable.saga_the_legend_of_zelda));
+                "https://picsum.photos/id/1015/300/300"));
+
         videojuegos.add(new Videojuego("Super Mario Kart 8 Deluxe", "Nintendo Switch",
-                R.drawable.mariokart));
+                "https://picsum.photos/id/1016/300/300"));
+
         videojuegos.add(new Videojuego("Fortnite", "PC",
-                R.drawable.fortnite));
+                "https://picsum.photos/id/1020/300/300"));
+
         videojuegos.add(new Videojuego("GTA V", "PC",
-                R.drawable.gtav));
+                "https://picsum.photos/id/1024/300/300"));
+
         videojuegos.add(new Videojuego("FIFA", "PlayStation",
-                R.drawable.fifa));
+                "https://picsum.photos/id/1025/300/300"));
+
         videojuegos.add(new Videojuego("Pokémon", "Nintendo Switch",
-                R.drawable.pokemon));
+                "https://picsum.photos/id/1035/300/300"));
+
         videojuegos.add(new Videojuego("Dead by Daylight", "PC",
-                R.drawable.dbd));
+                "https://picsum.photos/id/1039/300/300"));
 
         listaVideojuegos.setLayoutManager(
                 new LinearLayoutManager(this));

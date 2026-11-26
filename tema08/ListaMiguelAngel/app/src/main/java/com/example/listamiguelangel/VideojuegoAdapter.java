@@ -10,6 +10,8 @@ import android.widget.Toast;
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
+import com.bumptech.glide.Glide;
+
 import java.util.ArrayList;
 
 public class VideojuegoAdapter extends RecyclerView.Adapter<VideojuegoAdapter.VideojuegoViewHolder> {
@@ -36,7 +38,10 @@ public class VideojuegoAdapter extends RecyclerView.Adapter<VideojuegoAdapter.Vi
 
         holder.txtNombre.setText(videojuego.getNombre());
         holder.txtPlataforma.setText(videojuego.getPlataforma());
-        holder.imgVideojuego.setImageResource(videojuego.getImagen());
+
+        Glide.with(holder.itemView)
+                .load(videojuego.getImagen())
+                .into(holder.imgVideojuego);
 
         holder.itemView.setOnClickListener(v ->
                 Toast.makeText(contexto, videojuego.getNombre(), Toast.LENGTH_SHORT).show());

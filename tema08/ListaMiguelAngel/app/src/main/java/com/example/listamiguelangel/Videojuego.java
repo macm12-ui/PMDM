@@ -4,9 +4,9 @@ public class Videojuego {
 
     private String nombre;
     private String plataforma;
-    private int imagen;
+    private String imagen;
 
-    public Videojuego(String nombre, String plataforma, int imagen) {
+    public Videojuego(String nombre, String plataforma, String imagen) {
         this.nombre = nombre;
         this.plataforma = plataforma;
         this.imagen = imagen;
@@ -20,7 +20,7 @@ public class Videojuego {
         return plataforma;
     }
 
-    public int getImagen() {
+    public String getImagen() {
         return imagen;
     }
 }
