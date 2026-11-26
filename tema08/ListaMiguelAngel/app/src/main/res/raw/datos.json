@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "nombre": "Minecraft",
+    "plataforma": "PC",
+    "imagen": "https://picsum.photos/id/1011/300/300"
+  },
+  {
+    "id": 2,
+    "nombre": "The Legend of Zelda",
+    "plataforma": "Nintendo Switch",
+    "imagen": "https://picsum.photos/id/1015/300/300"
+  },
+  {
+    "id": 3,
+    "nombre": "Super Mario Kart 8 Deluxe",
+    "plataforma": "Nintendo Switch",
+    "imagen": "https://picsum.photos/id/1016/300/300"
+  },
+  {
+    "id": 4,
+    "nombre": "Fortnite",
+    "plataforma": "PC",
+    "imagen": "https://picsum.photos/id/1020/300/300"
+  },
+  {
+    "id": 5,
+    "nombre": "GTA V",
+    "plataforma": "PC",
+    "imagen": "https://picsum.photos/id/1024/300/300"
+  },
+  {
+    "id": 6,
+    "nombre": "FIFA",
+    "plataforma": "PlayStation",
+    "imagen": "https://picsum.photos/id/1025/300/300"
+  },
+  {
+    "id": 7,
+    "nombre": "Pokémon",
+    "plataforma": "Nintendo Switch",
+    "imagen": "https://picsum.photos/id/1035/300/300"
+  },
+  {
+    "id": 8,
+    "nombre": "Dead by Daylight",
+    "plataforma": "PC",
+    "imagen": "https://picsum.photos/id/1039/300/300"
+  }
+]
