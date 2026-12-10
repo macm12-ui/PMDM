@@ -79,11 +79,12 @@ public class MainActivity extends AppCompatActivity {
 
                 JSONObject objeto = array.getJSONObject(i);
 
+                int id = objeto.getInt("id");
                 String titulo = objeto.getString("titulo");
                 String anio = objeto.getString("anio");
                 String imagen = objeto.getString("imagen");
 
-                peliculas.add(new Pelicula(titulo, anio, imagen));
+                peliculas.add(new Pelicula(id, titulo, anio, imagen));
             }
 
         } catch (JSONException e) {
