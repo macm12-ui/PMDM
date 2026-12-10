@@ -11,7 +11,7 @@ android {
     defaultConfig {
         applicationId = "com.example.listamiguelangel"
         minSdk = 24
-        targetSdk = 37
+        targetSdk = 36
         versionCode = 1
         versionName = "1.0"
 
@@ -40,4 +40,6 @@ dependencies {
     androidTestImplementation(libs.espresso.core)
     androidTestImplementation(libs.ext.junit)
     implementation(libs.volley)
+    implementation(libs.recyclerview)
+    implementation(libs.glide)
 }
