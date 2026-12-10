@@ -3,9 +3,9 @@ package com.example.listamiguelangel;
 import android.net.Uri;
 import android.os.Bundle;
 import android.util.Log;
+import android.view.View;
 import android.widget.ImageView;
 import android.widget.TextView;
-import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
 import com.android.volley.Request;
 import com.android.volley.RequestQueue;
@@ -23,6 +23,7 @@ public class DetalleActivity extends AppCompatActivity {
     private ImageView imgDetalle;
     private TextView txtTituloDetalle;
     private TextView txtAnioDetalle;
+    private TextView txtError;
     private RequestQueue cola;
 
     @Override
@@ -43,6 +44,7 @@ public class DetalleActivity extends AppCompatActivity {
         imgDetalle = findViewById(R.id.imgDetalle);
         txtTituloDetalle = findViewById(R.id.txtTituloDetalle);
         txtAnioDetalle = findViewById(R.id.txtAnioDetalle);
+        txtError = findViewById(R.id.txtError);
 
         id = getIntent().getIntExtra(EXTRA_ID, -1);
 
@@ -80,18 +82,35 @@ public class DetalleActivity extends AppCompatActivity {
 
                     } catch (JSONException e) {
                         Log.e("DetalleActivity", "Error al leer JSON", e);
+                        mostrarError("Error al cargar la película");
                     }
                 },
 
                 error -> {
                     Log.e("DetalleActivity", "Error de conexión", error);
 
-                    Toast.makeText(this,
-                            "No se ha podido conectar con el servidor",
-                            Toast.LENGTH_LONG).show();
+                    if (error.networkResponse != null
+                            && error.networkResponse.statusCode == 404) {
+
+                        mostrarError("La película ya no existe en el servidor");
+
+                    } else {
+
+                        mostrarError("No se ha podido conectar con el servidor");
+                    }
                 });
 
         cola.add(peticion);
+    }
+
+    private void mostrarError(String mensaje) {
+
+        imgDetalle.setVisibility(View.GONE);
+        txtTituloDetalle.setVisibility(View.GONE);
+        txtAnioDetalle.setVisibility(View.GONE);
+
+        txtError.setText(mensaje);
+        txtError.setVisibility(View.VISIBLE);
     }
 
     @Override
